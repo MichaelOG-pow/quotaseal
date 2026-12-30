@@ -1,0 +1,24 @@
+{
+  "name": "quotaseal-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "hardhat build",
+    "test": "hardhat test",
+    "deploy:bscTestnet": "hardhat run scripts/deploy.ts --network bscTestnet"
+  },
+  "dependencies": {
+    "@fhevm/solidity": "^0.14.9"
+  },
+  "devDependencies": {
+    "@fhevm/hardhat-plugin-v3": "^0.14.1",
+    "@fhevm/sdk": "^0.14.9",
+    "@nomicfoundation/hardhat-ignition": "^3.0.0",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "hardhat": "^3.0.0",
+    "typescript": "^5.7.0",
+    "viem": "^2.21.0"
+  }
+}

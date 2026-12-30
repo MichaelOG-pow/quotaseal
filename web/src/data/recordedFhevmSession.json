@@ -1,0 +1,303 @@
+{
+  "source": "Hardhat 3 + @fhevm/hardhat-plugin-v3 v0.14 (Local FHEVM Mock Coprocessor, chainId 31337)",
+  "recordedAt": "2026-12-30T12:43:26.617Z",
+  "bscTestnetAddresses": {
+    "chainId": 97,
+    "cUSDCMock": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+    "underlyingUSDCMock": "0xF468c93b4F9c5Fc72698d0674B7C5c61ceD124DC",
+    "wrappersRegistry": "0x84c5B9669b1BA109D31096c64AFEF1473Ac4Db43",
+    "aclHost": "0x9Adac873Ae2f737AF011f0778305Cff0B220ac36",
+    "fhevmExecutor": "0x24f6bBCd97E2FE90E43cb9C32B89A9828d8Ece08",
+    "kmsVerifier": "0x1F7CAD0c05fDED5F988683AdfDB4F242b310cdcB",
+    "deployerReadyAddress": "0xaeba65Adc3338B3F338c12Acb12b83edBB64663a"
+  },
+  "localSession": {
+    "chainId": 31337,
+    "mockTokenAddress": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+    "vaultAddress": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+    "ownerAddress": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+    "agentAddress": "0x70997970c51812dc3a010c7d01b50e0d17dc79c8",
+    "auditorAddress": "0x976ea74026e726554db657fa54763abd0c3a0aa9",
+    "auditorExpiresAt": "1798721043",
+    "budgetHandle": "0x13aa141a9d2ad56b1669763bd430397725652529a6000000000000007a690500",
+    "spentHandle": "0xa1cc91db8ba9a8b44198904eec060dacd2bff3a4d0ff0000000000007a690500",
+    "monthlyBudgetUsd": 1200,
+    "monthlySpentUsd": 1050,
+    "remainingBudgetUsd": 150
+  },
+  "vendors": [
+    {
+      "id": "meridian",
+      "name": "Meridian SEC Filings API",
+      "category": "US Equities & 10-K/10-Q",
+      "city": "New York, NY",
+      "address": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "capHandle": "0x775d51a4f09af02aaf436047faf08b629234f14375000000000000007a690500",
+      "spentHandle": "0x51bd00b3a51fa66b453c2f2b37a59f636c8a7f7f2eff0000000000007a690500",
+      "balanceHandle": "0x4a8c52273ce86c0ae52c81bc22abd5842c9cd3221aff0000000000007a690500",
+      "capUsd": 400,
+      "spentUsd": 260,
+      "tokenBalanceUsd": 260
+    },
+    {
+      "id": "clearsky",
+      "name": "ClearSky US Freight Telemetry",
+      "category": "US Supply Chain & Weather",
+      "city": "Chicago, IL",
+      "address": "0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+      "capHandle": "0x49fc12e66b3f2ed41ec2942ddac6cdd3bc23d578d5000000000000007a690500",
+      "spentHandle": "0x9c78cfeddfa16128f1ad23b6da751d42b456fd55a6ff0000000000007a690500",
+      "balanceHandle": "0x51142e5ba2af5a5bada0bf9f70b5beafdf9fead1c9ff0000000000007a690500",
+      "capUsd": 550,
+      "spentUsd": 480,
+      "tokenBalanceUsd": 480
+    },
+    {
+      "id": "pulsegrid",
+      "name": "PulseGrid US Retail Foot-Traffic",
+      "category": "US Consumer Analytics",
+      "city": "Austin, TX",
+      "address": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+      "capHandle": "0xf9f0a814b4e4638a42aab459f229d3c605944b75ed000000000000007a690500",
+      "spentHandle": "0x94b276a72b5159ac05cba40fd36136e3056e0973dcff0000000000007a690500",
+      "balanceHandle": "0xd02f74bbd972833aaacad762c52efc78059ab14c3bff0000000000007a690500",
+      "capUsd": 450,
+      "spentUsd": 310,
+      "tokenBalanceUsd": 310
+    },
+    {
+      "id": "harborline",
+      "name": "HarborLine US Port Dwell Feed",
+      "category": "US Maritime & Customs",
+      "city": "Long Beach, CA",
+      "address": "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc",
+      "capHandle": "0xbbdeb638bccb0d7347a89959e82d04ff505115a158000000000000007a690500",
+      "spentHandle": "0x5ecdcf4b08cc72b36468e19e48fa436321e1a9547bff0000000000007a690500",
+      "balanceHandle": "0x819e58870ffc0c2e2180a8f9ae944b963395c0540eff0000000000007a690500",
+      "capUsd": 350,
+      "spentUsd": 0,
+      "tokenBalanceUsd": 0
+    }
+  ],
+  "payments": [
+    {
+      "id": 0,
+      "cycle": 1,
+      "vendorId": "meridian",
+      "vendorName": "Meridian SEC Filings API",
+      "vendorAddress": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "memoTag": "SEC-10K-RETAIL-Q4",
+      "invoiceRef": "US-MERIDIAN-2026-1041",
+      "memoHash": "0x9753e50b3fc4b51301a7031f56dd2b36a6cef4dc6e72a1aaa27ae50058fb15c5",
+      "rationale": "Pull Q4 2026 SEC 10-K filings for top 12 US retail chains to benchmark inventory turns.",
+      "outcomeExplanation": "Settled within monthly budget and Meridian vendor cap.",
+      "txHash": "0x30396974162dca8b63ac583e90c8b77746e24e8ae93b7a5a281b106e19aee2fa",
+      "blockNumber": "35",
+      "gasUsed": "3100616",
+      "handles": {
+        "requestedAmount": "0xf18ef4d176a5a7aca40788cb19629ea05886fa5fcf000000000000007a690500",
+        "settledAmount": "0xa862e3dbeaca4b0913ae68afbe37c6f22586bb0ba8ff0000000000007a690500",
+        "paid": "0xba989e446a071b11cd8aaf86c0addddc27f0ac6cd4ff0000000000007a690000",
+        "remainingBudgetAfter": "0x49e30e408fae35f1f2649e2ccc640beffef137407bff0000000000007a690500",
+        "remainingProviderCapAfter": "0x88d7e6ffe365f04c3c1803f5b7a26697663f579fa1ff0000000000007a690500"
+      },
+      "decrypted": {
+        "requestedUsd": 260,
+        "settledUsd": 260,
+        "paid": true,
+        "remainingBudgetUsd": 940,
+        "remainingVendorCapUsd": 140
+      }
+    },
+    {
+      "id": 1,
+      "cycle": 1,
+      "vendorId": "clearsky",
+      "vendorName": "ClearSky US Freight Telemetry",
+      "vendorAddress": "0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+      "memoTag": "US-FREIGHT-CORRIDOR",
+      "invoiceRef": "US-CLEARSKY-2026-8820",
+      "memoHash": "0xab63680effb39ad8c2ea1bfd0c0f2ef5198d7f2a227cd131049b06c5e7da5f55",
+      "rationale": "Acquire I-80 and I-10 Midwest-to-West-Coast truckload spot rates and winter weather delays.",
+      "outcomeExplanation": "Settled within monthly budget and ClearSky vendor cap.",
+      "txHash": "0xc8fd6e4f8b83a5c0f2c1a77f6698f0811622ba61521762ab5825128049bfc644",
+      "blockNumber": "36",
+      "gasUsed": "3123352",
+      "handles": {
+        "requestedAmount": "0x64301fd7be75c3e76022039e89a74eb88caef6b32d000000000000007a690500",
+        "settledAmount": "0x51142e5ba2af5a5bada0bf9f70b5beafdf9fead1c9ff0000000000007a690500",
+        "paid": "0x51a66e5e60442f1885ba4fb8224aeeb1f762565918ff0000000000007a690000",
+        "remainingBudgetAfter": "0xa8090798b8fa32e7e2bc6079a3fd963248eb81396aff0000000000007a690500",
+        "remainingProviderCapAfter": "0xb7c635ceb002ed496ac7f9f6fa048b947de23f6c38ff0000000000007a690500"
+      },
+      "decrypted": {
+        "requestedUsd": 480,
+        "settledUsd": 480,
+        "paid": true,
+        "remainingBudgetUsd": 460,
+        "remainingVendorCapUsd": 70
+      }
+    },
+    {
+      "id": 2,
+      "cycle": 1,
+      "vendorId": "meridian",
+      "vendorName": "Meridian SEC Filings API",
+      "vendorAddress": "0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+      "memoTag": "SEC-8K-MNA-ALERT",
+      "invoiceRef": "US-MERIDIAN-2026-1049",
+      "memoHash": "0xbe3128169cc0fa50df7fa66d79f38ae6a1de77f4f09d40dc7b9b060ef6961520",
+      "rationale": "Attempt deep-dive SEC 8-K M&A feed ($220) — exceeds Meridian remaining $140 cap.",
+      "outcomeExplanation": "Blocked (Silent Zero): $220 exceeds Meridian remaining $140 vendor cap, even though monthly budget has $460 left.",
+      "txHash": "0x9ecebafa225ca9a359f53eb7ebec2007c9218de6c8059eec5ee7aabb219c410c",
+      "blockNumber": "37",
+      "gasUsed": "3086039",
+      "handles": {
+        "requestedAmount": "0xeb1309e9afbdd946b011880430d540fc1ab7ec0d4a000000000000007a690500",
+        "settledAmount": "0xa2b609cfbb2e239b6e780e27207c131c804832a982ff0000000000007a690500",
+        "paid": "0xe3b5f8d6e66622257acec1958c1c078da52e2c94d9ff0000000000007a690000",
+        "remainingBudgetAfter": "0xeece96cca49bd4f3d3e83831a5f42c0e3e5ec19aa7ff0000000000007a690500",
+        "remainingProviderCapAfter": "0x5e5072f17ebf9529291e0b73375999ccc067294c6bff0000000000007a690500"
+      },
+      "decrypted": {
+        "requestedUsd": 220,
+        "settledUsd": 0,
+        "paid": false,
+        "remainingBudgetUsd": 460,
+        "remainingVendorCapUsd": 140
+      }
+    },
+    {
+      "id": 3,
+      "cycle": 1,
+      "vendorId": "pulsegrid",
+      "vendorName": "PulseGrid US Retail Foot-Traffic",
+      "vendorAddress": "0x15d34aaf54267db7d7c367839aaf71a00a2c6a65",
+      "memoTag": "US-MALL-FOOTFALL",
+      "invoiceRef": "US-PULSEGRID-2026-3315",
+      "memoHash": "0x6750ba57160c8514dd0c81a4a21b08d2447a69d62bdf2f1ea17644036b846f4f",
+      "rationale": "Purchase December US metro shopping-center foot-traffic panel across 25 US MSAs.",
+      "outcomeExplanation": "Settled within remaining $460 monthly budget and PulseGrid $450 cap.",
+      "txHash": "0xf73f5a1199c5a1aa61e27a64e21472a661d8444569586ac3c2c839b46e9b038c",
+      "blockNumber": "38",
+      "gasUsed": "3123340",
+      "handles": {
+        "requestedAmount": "0xad8c282738e0dde7715f09dce6946f8c3715b2b02f000000000000007a690500",
+        "settledAmount": "0xd02f74bbd972833aaacad762c52efc78059ab14c3bff0000000000007a690500",
+        "paid": "0x385e9e42c7946b6ffd003bb2b4aaab1aa7545fbe43ff0000000000007a690000",
+        "remainingBudgetAfter": "0xb835dd6659cbd94ce75de70daf293352c4a68e93a6ff0000000000007a690500",
+        "remainingProviderCapAfter": "0xfc5bc618c2c9acdc5fd0d91f21e6394a3702555a93ff0000000000007a690500"
+      },
+      "decrypted": {
+        "requestedUsd": 310,
+        "settledUsd": 310,
+        "paid": true,
+        "remainingBudgetUsd": 150,
+        "remainingVendorCapUsd": 140
+      }
+    },
+    {
+      "id": 4,
+      "cycle": 1,
+      "vendorId": "harborline",
+      "vendorName": "HarborLine US Port Dwell Feed",
+      "vendorAddress": "0x9965507d1a55bcc2695c58ba16fb37d819b0a4dc",
+      "memoTag": "LA-LB-PORT-DWELL",
+      "invoiceRef": "US-HARBORLINE-2026-5502",
+      "memoHash": "0x119a851200de614a2366e6fc8d21f2d40500efc03c5de9ab464246f1ae60c54d",
+      "rationale": "Attempt Port of Los Angeles / Long Beach container dwell feed ($250) — exceeds remaining $150 monthly budget.",
+      "outcomeExplanation": "Blocked (Silent Zero): $250 exceeds remaining $150 monthly budget, even though HarborLine has $350 cap.",
+      "txHash": "0xcbcc03d28f55d95840372fba937bc8fc598ca53443ac7d6690550083ae70fcf0",
+      "blockNumber": "39",
+      "gasUsed": "2984022",
+      "handles": {
+        "requestedAmount": "0x86404c446fb813788dd1e83253163fa097991e248e000000000000007a690500",
+        "settledAmount": "0x819e58870ffc0c2e2180a8f9ae944b963395c0540eff0000000000007a690500",
+        "paid": "0x67434d34ef8053ceb446b75360aa7551d4eaff486fff0000000000007a690000",
+        "remainingBudgetAfter": "0x6bce4e91898051b93de5722d3fe70fa0123f1e5a2dff0000000000007a690500",
+        "remainingProviderCapAfter": "0xe048724a9d65f22269c6704481563b028f0900406cff0000000000007a690500"
+      },
+      "decrypted": {
+        "requestedUsd": 250,
+        "settledUsd": 0,
+        "paid": false,
+        "remainingBudgetUsd": 150,
+        "remainingVendorCapUsd": 350
+      }
+    }
+  ],
+  "txLog": [
+    {
+      "step": "Fund Vault ($2,500 cUSDC)",
+      "txHash": "0x3601811a3a7639d79dd45f9fc55476221ca2d02fbce07dc6e5d0b5ab25492c2a",
+      "gasUsed": "213496",
+      "blockNumber": "29"
+    },
+    {
+      "step": "Set Encrypted Monthly Budget ($1,200)",
+      "txHash": "0xdb61eea6fe3a44e4a42bda8f731ab8a4a96826a82f90c1e1c184f6eed56968cc",
+      "gasUsed": "458641",
+      "blockNumber": "30"
+    },
+    {
+      "step": "Configure Meridian SEC Filings API (Encrypted Cap $400)",
+      "txHash": "0x8f8367e639a01db66880e582175194983d08ad7376879173260017ab19f313bb",
+      "gasUsed": "709215",
+      "blockNumber": "31"
+    },
+    {
+      "step": "Configure ClearSky US Freight Telemetry (Encrypted Cap $550)",
+      "txHash": "0x9cc536aad994ca59a327a9613231e83e7c1be06f0c479f779f8204b3aacdb710",
+      "gasUsed": "692235",
+      "blockNumber": "32"
+    },
+    {
+      "step": "Configure PulseGrid US Retail Foot-Traffic (Encrypted Cap $450)",
+      "txHash": "0xe2110a5a6830bea07f7a0d557819cec34bc5de05abacbad66093a5bd1af28f66",
+      "gasUsed": "714469",
+      "blockNumber": "33"
+    },
+    {
+      "step": "Configure HarborLine US Port Dwell Feed (Encrypted Cap $350)",
+      "txHash": "0x6283f087d92e07ec918bfed06b8558097015bec2e5a1d6cde4dad56f2228f6ae",
+      "gasUsed": "692199",
+      "blockNumber": "34"
+    },
+    {
+      "step": "Agent Payment #0 -> Meridian SEC Filings API",
+      "txHash": "0x30396974162dca8b63ac583e90c8b77746e24e8ae93b7a5a281b106e19aee2fa",
+      "gasUsed": "3100616",
+      "blockNumber": "35"
+    },
+    {
+      "step": "Agent Payment #1 -> ClearSky US Freight Telemetry",
+      "txHash": "0xc8fd6e4f8b83a5c0f2c1a77f6698f0811622ba61521762ab5825128049bfc644",
+      "gasUsed": "3123352",
+      "blockNumber": "36"
+    },
+    {
+      "step": "Agent Payment #2 -> Meridian SEC Filings API",
+      "txHash": "0x9ecebafa225ca9a359f53eb7ebec2007c9218de6c8059eec5ee7aabb219c410c",
+      "gasUsed": "3086039",
+      "blockNumber": "37"
+    },
+    {
+      "step": "Agent Payment #3 -> PulseGrid US Retail Foot-Traffic",
+      "txHash": "0xf73f5a1199c5a1aa61e27a64e21472a661d8444569586ac3c2c839b46e9b038c",
+      "gasUsed": "3123340",
+      "blockNumber": "38"
+    },
+    {
+      "step": "Agent Payment #4 -> HarborLine US Port Dwell Feed",
+      "txHash": "0xcbcc03d28f55d95840372fba937bc8fc598ca53443ac7d6690550083ae70fcf0",
+      "gasUsed": "2984022",
+      "blockNumber": "39"
+    },
+    {
+      "step": "Grant 24h Auditor Access",
+      "txHash": "0x1b6df600e0f1741ffc421c02ead5a37d4cd13fb9fdcc8f2db9fa038b62f78bb9",
+      "gasUsed": "1198658",
+      "blockNumber": "40"
+    }
+  ]
+}

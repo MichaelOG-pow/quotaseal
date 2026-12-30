@@ -1,0 +1,13 @@
+node_modules
+.secrets/
+*.key
+.env
+.env.*
+contracts/artifacts
+contracts/cache
+contracts/coverage
+contracts/types
+contracts/ignition/deployments
+web/dist
+web/.vite
+.DS_Store
