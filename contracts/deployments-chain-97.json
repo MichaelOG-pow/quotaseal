@@ -1,0 +1,8 @@
+{
+  "chainId": 97,
+  "deployedAt": "2026-12-30T12:59:19.553Z",
+  "deployer": "0xaeba65adc3338b3f338c12acb12b83edbb64663a",
+  "agent": "0xdbEFcBB4B50F3884267e5353be6a9F46d9265a64",
+  "cUSDCMock": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+  "quotaSealVault": "0x67400c535591d8dd6cf7211a89a2eb816fd45040"
+}

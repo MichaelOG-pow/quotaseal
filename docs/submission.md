@@ -8,6 +8,8 @@ Confidential monthly budgets and per-vendor spending caps for autonomous AI rese
 - **Live Web App (Render):** https://quotaseal.onrender.com
 - **Hackathon:** BNB Chain Privacy Hackathon — Zama Track (10,000 cUSDT)
 - **Target Network:** BNB Smart Chain Testnet (Chain ID 97) · Zama `cUSDCMock` (`0xbD875FBC6048461f703691793049Da082CeF9e78`)
+- **QuotaSealVault on BSC testnet:** `0x67400C535591d8Dd6cF7211a89A2eb816Fd45040` ([BscScan](https://testnet.bscscan.com/address/0x67400C535591d8Dd6cF7211a89A2eb816Fd45040), verified on Sourcify)
+- **Demo video:** `/workspace/quotaseal-demo.mp4` (not uploaded)
 
 ---
 
@@ -101,3 +103,38 @@ Live demo: https://quotaseal.onrender.com
 - **2:30 – 2:55 | Live BSC Testnet Mode & Closing**
   - *Visual:* Click **"Live BSC Testnet"** in the top mode toggle to show MetaMask chain 97 connection and Zama's `cUSDCMock` (`0xbD87...9e78`), then finish on the GitHub repo / tests summary.
   - *Narration:* "All six FHEVM v0.14 Hardhat tests pass, and `QuotaSealVault` inherits `ZamaBscConfig` for BSC Testnet and BNB Chain Mainnet. Thanks for watching — try QuotaSeal live at the link below."
+
+
+---
+
+## BSC Testnet Deployment and Transactions (chain 97)
+
+QuotaSealVault: `0x67400C535591d8Dd6cF7211a89A2eb816Fd45040` (Sourcify exact match).
+
+| # | Step | Sender | Block | Gas used | Transaction |
+|---|---|---|---|---|---|
+| 1 | Deploy QuotaSealVault (agent set in constructor) | owner | 151497376 | 2,365,487 | [0x777b30f4…](https://testnet.bscscan.com/tx/0x777b30f42a04bd1ea5b72b225f6a2d7e638cd1b4ac4dc7097bee8d87ae0426d5) |
+| 2 | Fund agent wallet with 0.01 tBNB | owner | 151497592 | 21,000 | [0x3f3cc056…](https://testnet.bscscan.com/tx/0x3f3cc056fd0f3c12173b8a8f4504e75e222cde71f95d9b5b55f152789d0cab4f) |
+| 3 | Mint 2,500 USDCMock to owner | owner | 151497601 | 52,575 | [0x61e841f2…](https://testnet.bscscan.com/tx/0x61e841f2f725a16ad214d8f66e96146c36adac44a3156b95458c4ef8a03cebf4) |
+| 4 | Approve cUSDCMock wrapper to spend 2,500 USDCMock | owner | 151497611 | 46,892 | [0x21da3cf2…](https://testnet.bscscan.com/tx/0x21da3cf2f695714ac0a52d441a93805b09f8041b79bca66384100c3f83dfe164) |
+| 5 | Wrap 2,500 USDCMock -> cUSDCMock, minted to QuotaSealVault | owner | 151497621 | 376,961 | [0x9b28d489…](https://testnet.bscscan.com/tx/0x9b28d489d452e41721ef79c861432bc754813abd21b77266a7b1b9f76c86fbfe) |
+| 6 | Set encrypted monthly budget = $1,200 | owner | 151497643 | 333,539 | [0xe65529ff…](https://testnet.bscscan.com/tx/0xe65529ff563aeaef3790ef4a6ffd22f9a0de9691d8dba7b06dfe358d48510ed5) |
+| 7 | Configure Meridian SEC Filings API with encrypted cap = $400 | owner | 151497661 | 556,710 | [0xcf024f7b…](https://testnet.bscscan.com/tx/0xcf024f7b650d60cb5fc057c51616f6add0234ec6cd3ac8ede3e37beb011f14f3) |
+| 8 | Configure ClearSky US Freight Telemetry with encrypted cap = $550 | owner | 151497679 | 539,682 | [0xedc598c8…](https://testnet.bscscan.com/tx/0xedc598c837b633aaf7b07004250c174e8d0947d8bd20fcf075912a3cea4e13b6) |
+| 9 | Configure PulseGrid US Retail Foot-Traffic with encrypted cap = $450 | owner | 151497697 | 561,904 | [0xc0f251e5…](https://testnet.bscscan.com/tx/0xc0f251e5df8fda4a9d9cb1c33a8090bcc3d9b6f2e1b6acce53b91511476e38e7) |
+| 10 | Agent payment #0: $260 to meridian (SEC-10K-RETAIL-Q4) | agent | 151497716 | 1,788,824 | [0xca655c97…](https://testnet.bscscan.com/tx/0xca655c97709fd562545ea163822ed4f6be8c1f4be334b641d34a623d1ca6045d) |
+| 11 | Agent payment #1: $480 to clearsky (US-FREIGHT-CORRIDOR) | agent | 151497734 | 1,811,560 | [0x2f2c6755…](https://testnet.bscscan.com/tx/0x2f2c6755122ef4813e30ccecad4e63d58d19ff1789b514860b4279a367974ee1) |
+| 12 | Agent payment #2: $220 to meridian (SEC-8K-MNA-ALERT) | agent | 151497752 | 1,769,011 | [0x9eb98343…](https://testnet.bscscan.com/tx/0x9eb98343489e4536f044ff40e9d0455306752e61bf3166b91b8eca7a560ed39c) |
+| 13 | Agent payment #3: $310 to pulsegrid (US-MALL-FOOTFALL) | agent | 151497772 | 1,811,536 | [0x21da3dc8…](https://testnet.bscscan.com/tx/0x21da3dc8902daebea64273da74884a5c3f9068e7bd720ded2873f2ff8d7ce0e3) |
+| 14 | Agent payment #4: $200 to clearsky (US-RAIL-INTERMODAL) | agent | 151497790 | 1,769,059 | [0xcfeb6c04…](https://testnet.bscscan.com/tx/0xcfeb6c0452506234cfeae885d322757063d653d3cf425ae9af12df17de13350f) |
+| 15 | Grant auditor access for 7 days | owner | 151497799 | 1,133,471 | [0x2adbcfd1…](https://testnet.bscscan.com/tx/0x2adbcfd11cba3f246b49bb81cdaa88335c2e7e6ab2dd4bfeed9772ca053383fe) |
+
+Real results, confirmed by per-role user decryption through the Zama testnet relayer: budget $1,200, spent $1,050, remaining $150. Payments #0 ($260), #1 ($480) and #3 ($310) settled. Payment #2 ($220) was blocked by Meridian's cap and #4 ($200) by the monthly budget; both succeeded on-chain and moved $0 (silent zero), and the decrypted `paid` flag is false for both. The auditor was granted 7 days.
+
+| Payment | Vendor | Owner | Auditor | Agent | Recipient provider | Other providers |
+|---|---|---|---|---|---|---|
+| #0 SEC-10K-RETAIL-Q4 | meridian | settled, $260 (requested $260) | settled, $260 (requested $260) | settled, $260 (requested $260) | settled, $260 | clearsky: UnauthorizedRole; pulsegrid: UnauthorizedRole |
+| #1 US-FREIGHT-CORRIDOR | clearsky | settled, $480 (requested $480) | settled, $480 (requested $480) | settled, $480 (requested $480) | settled, $480 | meridian: UnauthorizedRole; pulsegrid: UnauthorizedRole |
+| #2 SEC-8K-MNA-ALERT | meridian | silent zero, $0 (requested $220) | silent zero, $0 (requested $220) | silent zero, $0 (requested $220) | silent zero, $0 | clearsky: UnauthorizedRole; pulsegrid: UnauthorizedRole |
+| #3 US-MALL-FOOTFALL | pulsegrid | settled, $310 (requested $310) | settled, $310 (requested $310) | settled, $310 (requested $310) | settled, $310 | meridian: UnauthorizedRole; clearsky: UnauthorizedRole |
+| #4 US-RAIL-INTERMODAL | clearsky | silent zero, $0 (requested $200) | silent zero, $0 (requested $200) | silent zero, $0 (requested $200) | silent zero, $0 | meridian: UnauthorizedRole; pulsegrid: UnauthorizedRole |

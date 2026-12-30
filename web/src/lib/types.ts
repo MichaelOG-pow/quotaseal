@@ -1,5 +1,5 @@
 export type RoleTab = 'owner' | 'agent' | 'provider' | 'auditor';
-export type AppMode = 'recorded' | 'live-bsc';
+export type AppMode = 'testnet' | 'recorded' | 'live-bsc';
 
 export interface VendorRecord {
   id: string;

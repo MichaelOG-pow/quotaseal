@@ -16,6 +16,8 @@ import {
   Wallet,
 } from 'lucide-react';
 import recordedSession from './data/recordedFhevmSession.json';
+import { TESTNET, testnetPayments, testnetVendors, txUrl, addrUrl } from './data/testnetSession';
+import { TestnetProof } from './components/TestnetProof';
 import { SilentZeroBadge } from './components/SilentZeroBadge';
 import { VisibilityMatrix } from './components/VisibilityMatrix';
 import {
@@ -42,32 +44,34 @@ const SAMPLE_BRIEFS = [
   'West Coast Port Congestion Impact on US Apparel Importers',
 ];
 
-function initialPayments(): PaymentRecordItem[] {
+function initialPayments(mode: 'testnet' | 'mock' = 'testnet'): PaymentRecordItem[] {
+  if (mode === 'testnet') return testnetPayments();
   return recordedSession.payments.map((p) => ({
     ...p,
     origin: 'recorded-fhevm' as const,
   }));
 }
 
-function initialVendors(): VendorRecord[] {
+function initialVendors(mode: 'testnet' | 'mock' = 'testnet'): VendorRecord[] {
+  if (mode === 'testnet') return testnetVendors();
   return recordedSession.vendors.map((v) => ({ ...v }));
 }
 
 export default function App() {
-  const [mode, setMode] = useState<AppMode>('recorded');
+  const [mode, setMode] = useState<AppMode>('testnet');
   const [role, setRole] = useState<RoleTab>('owner');
 
   // Vault state (initialized from real recorded Hardhat 3 FHEVM v0.14 session)
   const [cycle, setCycle] = useState<number>(1);
-  const [monthlyBudgetUsd, setMonthlyBudgetUsd] = useState<number>(recordedSession.localSession.monthlyBudgetUsd);
-  const [monthlySpentUsd, setMonthlySpentUsd] = useState<number>(recordedSession.localSession.monthlySpentUsd);
+  const [monthlyBudgetUsd, setMonthlyBudgetUsd] = useState<number>(TESTNET.budgetUsd);
+  const [monthlySpentUsd, setMonthlySpentUsd] = useState<number>(TESTNET.spentUsd);
   const [vendors, setVendors] = useState<VendorRecord[]>(initialVendors);
   const [payments, setPayments] = useState<PaymentRecordItem[]>(initialPayments);
   const [selectedPaymentId, setSelectedPaymentId] = useState<number>(2); // Default to #2 (silent-zero vendor cap) so judges see it immediately!
   const [showRawHandles, setShowRawHandles] = useState<boolean>(false);
 
   // Owner controls
-  const [budgetInput, setBudgetInput] = useState<string>(String(recordedSession.localSession.monthlyBudgetUsd));
+  const [budgetInput, setBudgetInput] = useState<string>(String(TESTNET.budgetUsd));
   const [ownerToast, setOwnerToast] = useState<string>('');
 
   // Provider view selector
@@ -75,7 +79,7 @@ export default function App() {
 
   // Auditor view state
   const [auditorActive, setAuditorActive] = useState<boolean>(true);
-  const [auditorWindowLabel, setAuditorWindowLabel] = useState<string>('24 hours (Active)');
+  const [auditorWindowLabel, setAuditorWindowLabel] = useState<string>('7 days (Active on BSC testnet)');
 
   // Gemini Agent run state
   const [brief, setBrief] = useState<string>(SAMPLE_BRIEFS[0]);
@@ -146,18 +150,39 @@ export default function App() {
   }
 
   function handleResetRecorded() {
+    const src = mode === 'recorded' ? 'mock' : 'testnet';
     setCycle(1);
-    setMonthlyBudgetUsd(recordedSession.localSession.monthlyBudgetUsd);
-    setBudgetInput(String(recordedSession.localSession.monthlyBudgetUsd));
-    setMonthlySpentUsd(recordedSession.localSession.monthlySpentUsd);
-    setVendors(initialVendors());
-    setPayments(initialPayments());
+    const b = src === 'mock' ? recordedSession.localSession.monthlyBudgetUsd : TESTNET.budgetUsd;
+    setMonthlyBudgetUsd(b);
+    setBudgetInput(String(b));
+    setMonthlySpentUsd(src === 'mock' ? recordedSession.localSession.monthlySpentUsd : TESTNET.spentUsd);
+    setVendors(initialVendors(src));
+    setPayments(initialPayments(src));
     setAgentSteps([]);
     setAgentMeta(null);
     setSelectedPaymentId(2);
     setAuditorActive(true);
     setAuditorWindowLabel('24 hours (Active)');
-    notify('Restored original recorded Hardhat 3 FHEVM v0.14 session.');
+    notify(mode === 'recorded' ? 'Restored the local Hardhat mock fallback session.' : 'Restored the recorded BSC testnet flow.');
+  }
+
+  function switchMode(next: AppMode) {
+    setMode(next);
+    if (next === 'live-bsc') return;
+    const src = next === 'recorded' ? 'mock' : 'testnet';
+    setCycle(1);
+    const b = src === 'mock' ? recordedSession.localSession.monthlyBudgetUsd : TESTNET.budgetUsd;
+    setMonthlyBudgetUsd(b);
+    setBudgetInput(String(b));
+    setMonthlySpentUsd(src === 'mock' ? recordedSession.localSession.monthlySpentUsd : TESTNET.spentUsd);
+    setVendors(initialVendors(src));
+    setPayments(initialPayments(src));
+    setAgentSteps([]);
+    setAgentMeta(null);
+    setSelectedPaymentId(2);
+    setSelectedVendorId('meridian');
+    setAuditorActive(true);
+    setAuditorWindowLabel(src === 'mock' ? '24 hours (Active)' : '7 days (Active on BSC testnet)');
   }
 
   async function handleRunAgent() {
@@ -352,20 +377,28 @@ export default function App() {
             {/* Mode switcher */}
             <div className="inline-flex rounded-lg border border-slate-800 bg-slate-900 p-0.5 text-xs">
               <button
-                onClick={() => setMode('recorded')}
+                onClick={() => switchMode('testnet')}
+                className={`rounded-md px-2.5 py-1 font-medium transition ${
+                  mode === 'testnet' ? 'bg-emerald-500 text-slate-950' : 'text-slate-400 hover:text-white'
+                }`}
+              >
+                BSC Testnet Flow
+              </button>
+              <button
+                onClick={() => switchMode('recorded')}
                 className={`rounded-md px-2.5 py-1 font-medium transition ${
                   mode === 'recorded' ? 'bg-emerald-500 text-slate-950' : 'text-slate-400 hover:text-white'
                 }`}
               >
-                Recorded FHEVM Demo
+                Local Mock (fallback)
               </button>
               <button
-                onClick={() => setMode('live-bsc')}
+                onClick={() => switchMode('live-bsc')}
                 className={`rounded-md px-2.5 py-1 font-medium transition ${
                   mode === 'live-bsc' ? 'bg-emerald-500 text-slate-950' : 'text-slate-400 hover:text-white'
                 }`}
               >
-                Live BSC Testnet
+                Wallet Inspector
               </button>
             </div>
           </div>
@@ -374,17 +407,36 @@ export default function App() {
 
       <main className="mx-auto max-w-7xl space-y-6 px-4 py-6 sm:px-6">
         {/* Transparent Mode Banner */}
-        {mode === 'recorded' ? (
+        {mode === 'testnet' ? (
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-500/30 bg-emerald-500/5 px-4 py-3 text-xs text-emerald-100">
             <div className="flex items-start gap-2.5">
               <Activity className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
               <div>
-                <strong className="font-semibold text-emerald-300">
-                  No-Wallet Judge Mode (Real Recorded Zama FHEVM v0.14 Session):
+                <strong className="font-semibold text-emerald-300">Real BSC testnet flow (chain 97), replayed for judges without a wallet:</strong>{' '}
+                Every payment, handle and decrypted value below comes from real transactions sent to{' '}
+                <a className="underline" href={addrUrl(TESTNET.vault)} target="_blank" rel="noreferrer">QuotaSealVault {shortHex(TESTNET.vault)}</a>{' '}
+                on BNB Smart Chain testnet, using Zama&apos;s official cUSDCMock and the Zama testnet relayer. The amounts were decrypted
+                with each role&apos;s own signed permit (user decryption). This is a no-wallet replay of those recorded results.
+                Running a new agent plan in the Agent tab is simulated locally and labelled as such.
+              </div>
+            </div>
+            <button
+              onClick={handleResetRecorded}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-emerald-500/40 bg-emerald-500/10 px-3 py-1.5 text-xs font-medium text-emerald-200 hover:bg-emerald-500/20"
+            >
+              <RefreshCw className="h-3.5 w-3.5" /> Reset to testnet flow
+            </button>
+          </div>
+        ) : mode === 'recorded' ? (
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-500/30 bg-emerald-500/5 px-4 py-3 text-xs text-emerald-100">
+            <div className="flex items-start gap-2.5">
+              <Activity className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+              <div>
+                <strong className="font-semibold text-amber-300">
+                  Fallback only: local Hardhat FHEVM mock (chain 31337), not BSC testnet.
                 </strong>{' '}
-                Initial payments #0–#4 replay real ciphertext handles, gas receipts, and FHE decryptions recorded from{' '}
-                <code>QuotaSealVault.sol</code> on <code>@fhevm/hardhat-plugin-v3</code> (chain 31337). Interactive
-                Gemini agent runs below simulate the exact same homomorphic rules locally.
+                These payments replay ciphertext handles and decryptions from a local mock coprocessor. Their tx hashes are local
+                and have no BscScan page. The primary demo is the BSC Testnet Flow.
               </div>
             </div>
             <button
@@ -443,6 +495,8 @@ export default function App() {
           </div>
         )}
 
+        {mode === 'testnet' && <TestnetProof />}
+
         {ownerToast && (
           <div className="rounded-lg border border-emerald-500/40 bg-emerald-500/15 px-4 py-2.5 text-xs font-medium text-emerald-200">
             {ownerToast}
@@ -494,7 +548,7 @@ export default function App() {
                 <div className="text-xs text-slate-400">Encrypted Monthly Budget (Cycle #{cycle})</div>
                 <div className="mt-1.5 text-2xl font-bold text-white">{formatUsd(monthlyBudgetUsd)}</div>
                 <div className="mt-1 font-mono text-[11px] text-slate-500">
-                  {showRawHandles ? shortHex(recordedSession.localSession.budgetHandle, 10, 6) : 'euint64 · Owner ACL'}
+                  {showRawHandles ? shortHex(mode === 'recorded' ? recordedSession.localSession.budgetHandle : TESTNET.budgetHandle, 10, 6) : 'euint64 · Owner ACL'}
                 </div>
               </div>
               <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-4">
@@ -698,7 +752,20 @@ export default function App() {
                             <div className="font-medium text-white">{p.vendorName}</div>
                             <div className="text-[11px] text-slate-400">{p.outcomeExplanation}</div>
                           </td>
-                          <td className="py-3 px-3 font-mono text-slate-300">{p.memoTag}</td>
+                          <td className="py-3 px-3 font-mono text-slate-300">
+                            {p.memoTag}
+                            <div className="mt-0.5 text-[10px]">
+                              {p.origin === 'bsc-testnet' ? (
+                                <a href={txUrl(p.txHash)} target="_blank" rel="noreferrer" onClick={(e) => e.stopPropagation()} className="text-sky-300 hover:underline">
+                                  BscScan tx {shortHex(p.txHash, 8, 4)}
+                                </a>
+                              ) : p.origin === 'interactive-sim' ? (
+                                <span className="text-amber-300">simulated locally</span>
+                              ) : (
+                                <span className="text-amber-300">local mock tx</span>
+                              )}
+                            </div>
+                          </td>
                           <td className="py-3 px-3 font-semibold text-slate-200">{formatUsd(p.decrypted.requestedUsd)}</td>
                           <td className="py-3 px-3">
                             <SilentZeroBadge
@@ -915,7 +982,7 @@ export default function App() {
                   <h2 className="text-base font-semibold text-white">Time-Limited Compliance Auditor Desk</h2>
                   <p className="text-xs text-slate-400">
                     Status: <strong className={auditorActive ? 'text-amber-300' : 'text-rose-400'}>{auditorWindowLabel}</strong>{' '}
-                    · Auditor Address: <span className="font-mono">{shortHex(recordedSession.localSession.auditorAddress)}</span>
+                    · Auditor Address: <span className="font-mono">{shortHex(mode === 'recorded' ? recordedSession.localSession.auditorAddress : TESTNET.roles.auditor)}</span>
                   </p>
                 </div>
               </div>

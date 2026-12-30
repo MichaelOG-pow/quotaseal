@@ -1,0 +1,791 @@
+{
+  "vault": "0x67400C535591d8Dd6cF7211a89A2eb816Fd45040",
+  "txs": [
+    {
+      "step": "Fund agent wallet with 0.01 tBNB",
+      "from": "0xaeba65Adc3338B3F338c12Acb12b83edBB64663a",
+      "role": "owner",
+      "txHash": "0x3f3cc056fd0f3c12173b8a8f4504e75e222cde71f95d9b5b55f152789d0cab4f",
+      "blockNumber": "151497592",
+      "status": "success",
+      "gasUsed": "21000",
+      "costTbnb": "0.0000021",
+      "bscscan": "https://testnet.bscscan.com/tx/0x3f3cc056fd0f3c12173b8a8f4504e75e222cde71f95d9b5b55f152789d0cab4f"
+    },
+    {
+      "step": "Mint 2,500 USDCMock to owner",
+      "from": "0xaeba65Adc3338B3F338c12Acb12b83edBB64663a",
+      "role": "owner",
+      "txHash": "0x61e841f2f725a16ad214d8f66e96146c36adac44a3156b95458c4ef8a03cebf4",
+      "blockNumber": "151497601",
+      "status": "success",
+      "gasUsed": "52575",
+      "costTbnb": "0.0000052575",
+      "bscscan": "https://testnet.bscscan.com/tx/0x61e841f2f725a16ad214d8f66e96146c36adac44a3156b95458c4ef8a03cebf4"
+    },
+    {
+      "step": "Approve cUSDCMock wrapper to spend 2,500 USDCMock",
+      "from": "0xaeba65Adc3338B3F338c12Acb12b83edBB64663a",
+      "role": "owner",
+      "txHash": "0x21da3cf2f695714ac0a52d441a93805b09f8041b79bca66384100c3f83dfe164",
+      "blockNumber": "151497611",
+      "status": "success",
+      "gasUsed": "46892",
+      "costTbnb": "0.0000046892",
+      "bscscan": "https://testnet.bscscan.com/tx/0x21da3cf2f695714ac0a52d441a93805b09f8041b79bca66384100c3f83dfe164"
+    },
+    {
+      "step": "Wrap 2,500 USDCMock -> cUSDCMock, minted to QuotaSealVault",
+      "from": "0xaeba65Adc3338B3F338c12Acb12b83edBB64663a",
+      "role": "owner",
+      "txHash": "0x9b28d489d452e41721ef79c861432bc754813abd21b77266a7b1b9f76c86fbfe",
+      "blockNumber": "151497621",
+      "status": "success",
+      "gasUsed": "376961",
+      "costTbnb": "0.0000376961",
+      "bscscan": "https://testnet.bscscan.com/tx/0x9b28d489d452e41721ef79c861432bc754813abd21b77266a7b1b9f76c86fbfe"
+    },
+    {
+      "step": "Set encrypted monthly budget = $1,200",
+      "from": "0xaeba65Adc3338B3F338c12Acb12b83edBB64663a",
+      "role": "owner",
+      "txHash": "0xe65529ff563aeaef3790ef4a6ffd22f9a0de9691d8dba7b06dfe358d48510ed5",
+      "blockNumber": "151497643",
+      "status": "success",
+      "gasUsed": "333539",
+      "costTbnb": "0.0000333539",
+      "bscscan": "https://testnet.bscscan.com/tx/0xe65529ff563aeaef3790ef4a6ffd22f9a0de9691d8dba7b06dfe358d48510ed5"
+    },
+    {
+      "step": "Configure Meridian SEC Filings API with encrypted cap = $400",
+      "from": "0xaeba65Adc3338B3F338c12Acb12b83edBB64663a",
+      "role": "owner",
+      "txHash": "0xcf024f7b650d60cb5fc057c51616f6add0234ec6cd3ac8ede3e37beb011f14f3",
+      "blockNumber": "151497661",
+      "status": "success",
+      "gasUsed": "556710",
+      "costTbnb": "0.000055671",
+      "bscscan": "https://testnet.bscscan.com/tx/0xcf024f7b650d60cb5fc057c51616f6add0234ec6cd3ac8ede3e37beb011f14f3"
+    },
+    {
+      "step": "Configure ClearSky US Freight Telemetry with encrypted cap = $550",
+      "from": "0xaeba65Adc3338B3F338c12Acb12b83edBB64663a",
+      "role": "owner",
+      "txHash": "0xedc598c837b633aaf7b07004250c174e8d0947d8bd20fcf075912a3cea4e13b6",
+      "blockNumber": "151497679",
+      "status": "success",
+      "gasUsed": "539682",
+      "costTbnb": "0.0000539682",
+      "bscscan": "https://testnet.bscscan.com/tx/0xedc598c837b633aaf7b07004250c174e8d0947d8bd20fcf075912a3cea4e13b6"
+    },
+    {
+      "step": "Configure PulseGrid US Retail Foot-Traffic with encrypted cap = $450",
+      "from": "0xaeba65Adc3338B3F338c12Acb12b83edBB64663a",
+      "role": "owner",
+      "txHash": "0xc0f251e5df8fda4a9d9cb1c33a8090bcc3d9b6f2e1b6acce53b91511476e38e7",
+      "blockNumber": "151497697",
+      "status": "success",
+      "gasUsed": "561904",
+      "costTbnb": "0.0000561904",
+      "bscscan": "https://testnet.bscscan.com/tx/0xc0f251e5df8fda4a9d9cb1c33a8090bcc3d9b6f2e1b6acce53b91511476e38e7"
+    },
+    {
+      "step": "Agent payment #0: $260 to meridian (SEC-10K-RETAIL-Q4)",
+      "from": "0xdbEFcBB4B50F3884267e5353be6a9F46d9265a64",
+      "role": "agent",
+      "txHash": "0xca655c97709fd562545ea163822ed4f6be8c1f4be334b641d34a623d1ca6045d",
+      "blockNumber": "151497716",
+      "status": "success",
+      "gasUsed": "1788824",
+      "costTbnb": "0.0001788824",
+      "bscscan": "https://testnet.bscscan.com/tx/0xca655c97709fd562545ea163822ed4f6be8c1f4be334b641d34a623d1ca6045d"
+    },
+    {
+      "step": "Agent payment #1: $480 to clearsky (US-FREIGHT-CORRIDOR)",
+      "from": "0xdbEFcBB4B50F3884267e5353be6a9F46d9265a64",
+      "role": "agent",
+      "txHash": "0x2f2c6755122ef4813e30ccecad4e63d58d19ff1789b514860b4279a367974ee1",
+      "blockNumber": "151497734",
+      "status": "success",
+      "gasUsed": "1811560",
+      "costTbnb": "0.000181156",
+      "bscscan": "https://testnet.bscscan.com/tx/0x2f2c6755122ef4813e30ccecad4e63d58d19ff1789b514860b4279a367974ee1"
+    },
+    {
+      "step": "Agent payment #2: $220 to meridian (SEC-8K-MNA-ALERT)",
+      "from": "0xdbEFcBB4B50F3884267e5353be6a9F46d9265a64",
+      "role": "agent",
+      "txHash": "0x9eb98343489e4536f044ff40e9d0455306752e61bf3166b91b8eca7a560ed39c",
+      "blockNumber": "151497752",
+      "status": "success",
+      "gasUsed": "1769011",
+      "costTbnb": "0.00019459121",
+      "bscscan": "https://testnet.bscscan.com/tx/0x9eb98343489e4536f044ff40e9d0455306752e61bf3166b91b8eca7a560ed39c"
+    },
+    {
+      "step": "Agent payment #3: $310 to pulsegrid (US-MALL-FOOTFALL)",
+      "from": "0xdbEFcBB4B50F3884267e5353be6a9F46d9265a64",
+      "role": "agent",
+      "txHash": "0x21da3dc8902daebea64273da74884a5c3f9068e7bd720ded2873f2ff8d7ce0e3",
+      "blockNumber": "151497772",
+      "status": "success",
+      "gasUsed": "1811536",
+      "costTbnb": "0.00019926896",
+      "bscscan": "https://testnet.bscscan.com/tx/0x21da3dc8902daebea64273da74884a5c3f9068e7bd720ded2873f2ff8d7ce0e3"
+    },
+    {
+      "step": "Agent payment #4: $200 to clearsky (US-RAIL-INTERMODAL)",
+      "from": "0xdbEFcBB4B50F3884267e5353be6a9F46d9265a64",
+      "role": "agent",
+      "txHash": "0xcfeb6c0452506234cfeae885d322757063d653d3cf425ae9af12df17de13350f",
+      "blockNumber": "151497790",
+      "status": "success",
+      "gasUsed": "1769059",
+      "costTbnb": "0.0001769059",
+      "bscscan": "https://testnet.bscscan.com/tx/0xcfeb6c0452506234cfeae885d322757063d653d3cf425ae9af12df17de13350f"
+    },
+    {
+      "step": "Grant auditor access for 7 days",
+      "from": "0xaeba65Adc3338B3F338c12Acb12b83edBB64663a",
+      "role": "owner",
+      "txHash": "0x2adbcfd11cba3f246b49bb81cdaa88335c2e7e6ab2dd4bfeed9772ca053383fe",
+      "blockNumber": "151497799",
+      "status": "success",
+      "gasUsed": "1133471",
+      "costTbnb": "0.0001133471",
+      "bscscan": "https://testnet.bscscan.com/tx/0x2adbcfd11cba3f246b49bb81cdaa88335c2e7e6ab2dd4bfeed9772ca053383fe"
+    }
+  ],
+  "decryption": {
+    "vault": "0x67400C535591d8Dd6cF7211a89A2eb816Fd45040",
+    "token": "0xbD875FBC6048461f703691793049Da082CeF9e78",
+    "decryptedAt": "2026-12-30T13:29:39.022Z",
+    "roles": {
+      "owner": {
+        "budgetGetter": "allowed",
+        "budgetHandle": "0x5795e69c0672ed256851a160ef664bfe1e9a53bc180000000000000000610500",
+        "spentHandle": "0xf785c86d904a2ab8734f2f38f01bd9e004c9acfc87ff00000000000000610500",
+        "budgetUsd": 1200,
+        "spentUsd": 1050,
+        "budgetDecrypt": true,
+        "spentDecrypt": true
+      },
+      "auditor": {
+        "budgetGetter": "allowed",
+        "budgetHandle": "0x5795e69c0672ed256851a160ef664bfe1e9a53bc180000000000000000610500",
+        "spentHandle": "0xf785c86d904a2ab8734f2f38f01bd9e004c9acfc87ff00000000000000610500",
+        "budgetUsd": 1200,
+        "spentUsd": 1050,
+        "budgetDecrypt": true,
+        "spentDecrypt": true
+      },
+      "agent": {
+        "budgetGetter": "reverted: UnauthorizedRole"
+      },
+      "meridian": {
+        "budgetGetter": "reverted: UnauthorizedRole"
+      }
+    },
+    "payments": [
+      {
+        "id": 0,
+        "cycle": 1,
+        "provider": "meridian",
+        "providerAddress": "0x00bC9a9BF4B30921CdAD78Ac30A0e159B1272bec",
+        "timestamp": 1798635708,
+        "memoHash": "0x9753e50b3fc4b51301a7031f56dd2b36a6cef4dc6e72a1aaa27ae50058fb15c5",
+        "memoTag": "SEC-10K-RETAIL-Q4",
+        "views": {
+          "owner": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x183ae2f97b08690943814a49cc484567e61aaf18f40000000000000000610500",
+              "settledAmount": "0x05dc9aa7b5cc57494b418ce4de09b90989709c877aff00000000000000610500",
+              "paid": "0x50a8541e86004f82d9be0349c86f4cf68ffeb97156ff00000000000000610000",
+              "remainingBudgetAfter": "0x12a2211f4b26835f3bb9b1d3f50a6a79edaecc8a99ff00000000000000610500",
+              "remainingProviderCapAfter": "0xd25bc0a8ee1d751d07ab23231bb8525f7049a1fa9aff00000000000000610500"
+            },
+            "requestedUsd": 260,
+            "settledUsd": 260,
+            "paid": true,
+            "remainingBudgetUsd": 940,
+            "remainingProviderCapUsd": 140,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": true,
+              "remainingCap": true
+            }
+          },
+          "auditor": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x183ae2f97b08690943814a49cc484567e61aaf18f40000000000000000610500",
+              "settledAmount": "0x05dc9aa7b5cc57494b418ce4de09b90989709c877aff00000000000000610500",
+              "paid": "0x50a8541e86004f82d9be0349c86f4cf68ffeb97156ff00000000000000610000",
+              "remainingBudgetAfter": "0x12a2211f4b26835f3bb9b1d3f50a6a79edaecc8a99ff00000000000000610500",
+              "remainingProviderCapAfter": "0xd25bc0a8ee1d751d07ab23231bb8525f7049a1fa9aff00000000000000610500"
+            },
+            "requestedUsd": 260,
+            "settledUsd": 260,
+            "paid": true,
+            "remainingBudgetUsd": 940,
+            "remainingProviderCapUsd": 140,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": true,
+              "remainingCap": true
+            }
+          },
+          "agent": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x183ae2f97b08690943814a49cc484567e61aaf18f40000000000000000610500",
+              "settledAmount": "0x05dc9aa7b5cc57494b418ce4de09b90989709c877aff00000000000000610500",
+              "paid": "0x50a8541e86004f82d9be0349c86f4cf68ffeb97156ff00000000000000610000",
+              "remainingBudgetAfter": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "remainingProviderCapAfter": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "requestedUsd": 260,
+            "settledUsd": 260,
+            "paid": true,
+            "remainingBudgetUsd": null,
+            "remainingProviderCapUsd": null,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": false,
+              "remainingCap": false
+            }
+          },
+          "meridian": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "settledAmount": "0x05dc9aa7b5cc57494b418ce4de09b90989709c877aff00000000000000610500",
+              "paid": "0x50a8541e86004f82d9be0349c86f4cf68ffeb97156ff00000000000000610000",
+              "remainingBudgetAfter": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "remainingProviderCapAfter": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "requestedUsd": null,
+            "settledUsd": 260,
+            "paid": true,
+            "remainingBudgetUsd": null,
+            "remainingProviderCapUsd": null,
+            "decrypt": {
+              "requested": false,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": false,
+              "remainingCap": false
+            }
+          },
+          "clearsky": {
+            "getter": "reverted: error"
+          },
+          "pulsegrid": {
+            "getter": "reverted: error"
+          }
+        }
+      },
+      {
+        "id": 1,
+        "cycle": 1,
+        "provider": "clearsky",
+        "providerAddress": "0x8ab8Ea3631ACE61D93CA95d0C684DF1B9a4750aE",
+        "timestamp": 1798635717,
+        "memoHash": "0xab63680effb39ad8c2ea1bfd0c0f2ef5198d7f2a227cd131049b06c5e7da5f55",
+        "memoTag": "US-FREIGHT-CORRIDOR",
+        "views": {
+          "owner": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0xed13dc1aa59f713df3f137c3c10441ed13b80ba0a90000000000000000610500",
+              "settledAmount": "0xdfee7bb3cd8a138453e2e37edd353d5d596d60af5aff00000000000000610500",
+              "paid": "0x5ca4503203e9e8ea52876d69bab86267ac0d51e54bff00000000000000610000",
+              "remainingBudgetAfter": "0x4383234456bc31f7cd92d09cf58f791f25920d9035ff00000000000000610500",
+              "remainingProviderCapAfter": "0xf163181a94e95c27c410269e64203c6a9423c02a3cff00000000000000610500"
+            },
+            "requestedUsd": 480,
+            "settledUsd": 480,
+            "paid": true,
+            "remainingBudgetUsd": 460,
+            "remainingProviderCapUsd": 70,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": true,
+              "remainingCap": true
+            }
+          },
+          "auditor": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0xed13dc1aa59f713df3f137c3c10441ed13b80ba0a90000000000000000610500",
+              "settledAmount": "0xdfee7bb3cd8a138453e2e37edd353d5d596d60af5aff00000000000000610500",
+              "paid": "0x5ca4503203e9e8ea52876d69bab86267ac0d51e54bff00000000000000610000",
+              "remainingBudgetAfter": "0x4383234456bc31f7cd92d09cf58f791f25920d9035ff00000000000000610500",
+              "remainingProviderCapAfter": "0xf163181a94e95c27c410269e64203c6a9423c02a3cff00000000000000610500"
+            },
+            "requestedUsd": 480,
+            "settledUsd": 480,
+            "paid": true,
+            "remainingBudgetUsd": 460,
+            "remainingProviderCapUsd": 70,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": true,
+              "remainingCap": true
+            }
+          },
+          "agent": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0xed13dc1aa59f713df3f137c3c10441ed13b80ba0a90000000000000000610500",
+              "settledAmount": "0xdfee7bb3cd8a138453e2e37edd353d5d596d60af5aff00000000000000610500",
+              "paid": "0x5ca4503203e9e8ea52876d69bab86267ac0d51e54bff00000000000000610000",
+              "remainingBudgetAfter": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "remainingProviderCapAfter": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "requestedUsd": 480,
+            "settledUsd": 480,
+            "paid": true,
+            "remainingBudgetUsd": null,
+            "remainingProviderCapUsd": null,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": false,
+              "remainingCap": false
+            }
+          },
+          "meridian": {
+            "getter": "reverted: error"
+          },
+          "clearsky": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "settledAmount": "0xdfee7bb3cd8a138453e2e37edd353d5d596d60af5aff00000000000000610500",
+              "paid": "0x5ca4503203e9e8ea52876d69bab86267ac0d51e54bff00000000000000610000",
+              "remainingBudgetAfter": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "remainingProviderCapAfter": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "requestedUsd": null,
+            "settledUsd": 480,
+            "paid": true,
+            "remainingBudgetUsd": null,
+            "remainingProviderCapUsd": null,
+            "decrypt": {
+              "requested": false,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": false,
+              "remainingCap": false
+            }
+          },
+          "pulsegrid": {
+            "getter": "reverted: error"
+          }
+        }
+      },
+      {
+        "id": 2,
+        "cycle": 1,
+        "provider": "meridian",
+        "providerAddress": "0x00bC9a9BF4B30921CdAD78Ac30A0e159B1272bec",
+        "timestamp": 1798635725,
+        "memoHash": "0xbe3128169cc0fa50df7fa66d79f38ae6a1de77f4f09d40dc7b9b060ef6961520",
+        "memoTag": "SEC-8K-MNA-ALERT",
+        "views": {
+          "owner": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0xff4797ed46a2fc70d3f108b4c3d3f477540122017f0000000000000000610500",
+              "settledAmount": "0xd9ca29956f17c0c7fd0451ed9a5ca36563bc0f3c7bff00000000000000610500",
+              "paid": "0x9d4a3252a46c5ce0daa86f077368f4f9aee20e84d9ff00000000000000610000",
+              "remainingBudgetAfter": "0xfbd6d63850d15ceddbb8ecb71910cd988c3c5b73b5ff00000000000000610500",
+              "remainingProviderCapAfter": "0x8361d8b1b6bd163752e5839058f48bb3d62efd2a02ff00000000000000610500"
+            },
+            "requestedUsd": 220,
+            "settledUsd": 0,
+            "paid": false,
+            "remainingBudgetUsd": 460,
+            "remainingProviderCapUsd": 140,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": true,
+              "remainingCap": true
+            }
+          },
+          "auditor": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0xff4797ed46a2fc70d3f108b4c3d3f477540122017f0000000000000000610500",
+              "settledAmount": "0xd9ca29956f17c0c7fd0451ed9a5ca36563bc0f3c7bff00000000000000610500",
+              "paid": "0x9d4a3252a46c5ce0daa86f077368f4f9aee20e84d9ff00000000000000610000",
+              "remainingBudgetAfter": "0xfbd6d63850d15ceddbb8ecb71910cd988c3c5b73b5ff00000000000000610500",
+              "remainingProviderCapAfter": "0x8361d8b1b6bd163752e5839058f48bb3d62efd2a02ff00000000000000610500"
+            },
+            "requestedUsd": 220,
+            "settledUsd": 0,
+            "paid": false,
+            "remainingBudgetUsd": 460,
+            "remainingProviderCapUsd": 140,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": true,
+              "remainingCap": true
+            }
+          },
+          "agent": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0xff4797ed46a2fc70d3f108b4c3d3f477540122017f0000000000000000610500",
+              "settledAmount": "0xd9ca29956f17c0c7fd0451ed9a5ca36563bc0f3c7bff00000000000000610500",
+              "paid": "0x9d4a3252a46c5ce0daa86f077368f4f9aee20e84d9ff00000000000000610000",
+              "remainingBudgetAfter": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "remainingProviderCapAfter": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "requestedUsd": 220,
+            "settledUsd": 0,
+            "paid": false,
+            "remainingBudgetUsd": null,
+            "remainingProviderCapUsd": null,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": false,
+              "remainingCap": false
+            }
+          },
+          "meridian": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "settledAmount": "0xd9ca29956f17c0c7fd0451ed9a5ca36563bc0f3c7bff00000000000000610500",
+              "paid": "0x9d4a3252a46c5ce0daa86f077368f4f9aee20e84d9ff00000000000000610000",
+              "remainingBudgetAfter": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "remainingProviderCapAfter": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "requestedUsd": null,
+            "settledUsd": 0,
+            "paid": false,
+            "remainingBudgetUsd": null,
+            "remainingProviderCapUsd": null,
+            "decrypt": {
+              "requested": false,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": false,
+              "remainingCap": false
+            }
+          },
+          "clearsky": {
+            "getter": "reverted: error"
+          },
+          "pulsegrid": {
+            "getter": "reverted: error"
+          }
+        }
+      },
+      {
+        "id": 3,
+        "cycle": 1,
+        "provider": "pulsegrid",
+        "providerAddress": "0x5232710E61B88A10FfD4c4F39b19391d1bd549C3",
+        "timestamp": 1798635734,
+        "memoHash": "0x6750ba57160c8514dd0c81a4a21b08d2447a69d62bdf2f1ea17644036b846f4f",
+        "memoTag": "US-MALL-FOOTFALL",
+        "views": {
+          "owner": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x4f32dfa3cc883a362b289822c42c3066cc404883c10000000000000000610500",
+              "settledAmount": "0x2efce6545c4398cd08ae2411badb4636bc674c40beff00000000000000610500",
+              "paid": "0x2175f53a1c71209dca1c993bbb681b105d0315305aff00000000000000610000",
+              "remainingBudgetAfter": "0x8960579b10b746b802c5f832647f6f3fb052078ddeff00000000000000610500",
+              "remainingProviderCapAfter": "0x636da2812a2dc860164addcf06defd35a16de259f5ff00000000000000610500"
+            },
+            "requestedUsd": 310,
+            "settledUsd": 310,
+            "paid": true,
+            "remainingBudgetUsd": 150,
+            "remainingProviderCapUsd": 140,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": true,
+              "remainingCap": true
+            }
+          },
+          "auditor": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x4f32dfa3cc883a362b289822c42c3066cc404883c10000000000000000610500",
+              "settledAmount": "0x2efce6545c4398cd08ae2411badb4636bc674c40beff00000000000000610500",
+              "paid": "0x2175f53a1c71209dca1c993bbb681b105d0315305aff00000000000000610000",
+              "remainingBudgetAfter": "0x8960579b10b746b802c5f832647f6f3fb052078ddeff00000000000000610500",
+              "remainingProviderCapAfter": "0x636da2812a2dc860164addcf06defd35a16de259f5ff00000000000000610500"
+            },
+            "requestedUsd": 310,
+            "settledUsd": 310,
+            "paid": true,
+            "remainingBudgetUsd": 150,
+            "remainingProviderCapUsd": 140,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": true,
+              "remainingCap": true
+            }
+          },
+          "agent": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x4f32dfa3cc883a362b289822c42c3066cc404883c10000000000000000610500",
+              "settledAmount": "0x2efce6545c4398cd08ae2411badb4636bc674c40beff00000000000000610500",
+              "paid": "0x2175f53a1c71209dca1c993bbb681b105d0315305aff00000000000000610000",
+              "remainingBudgetAfter": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "remainingProviderCapAfter": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "requestedUsd": 310,
+            "settledUsd": 310,
+            "paid": true,
+            "remainingBudgetUsd": null,
+            "remainingProviderCapUsd": null,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": false,
+              "remainingCap": false
+            }
+          },
+          "meridian": {
+            "getter": "reverted: error"
+          },
+          "clearsky": {
+            "getter": "reverted: error"
+          },
+          "pulsegrid": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "settledAmount": "0x2efce6545c4398cd08ae2411badb4636bc674c40beff00000000000000610500",
+              "paid": "0x2175f53a1c71209dca1c993bbb681b105d0315305aff00000000000000610000",
+              "remainingBudgetAfter": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "remainingProviderCapAfter": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "requestedUsd": null,
+            "settledUsd": 310,
+            "paid": true,
+            "remainingBudgetUsd": null,
+            "remainingProviderCapUsd": null,
+            "decrypt": {
+              "requested": false,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": false,
+              "remainingCap": false
+            }
+          }
+        }
+      },
+      {
+        "id": 4,
+        "cycle": 1,
+        "provider": "clearsky",
+        "providerAddress": "0x8ab8Ea3631ACE61D93CA95d0C684DF1B9a4750aE",
+        "timestamp": 1798635742,
+        "memoHash": "0x4826b7621e7e473f096998e20b38f7b981ec7a38d47254ca308971db2de54468",
+        "memoTag": "US-RAIL-INTERMODAL",
+        "views": {
+          "owner": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x6e3f8bc189ba770b6cf90c663d464e5652c11ee09d0000000000000000610500",
+              "settledAmount": "0x783eefb4f6b82bbdf1ca13e4288163d0078d6a372bff00000000000000610500",
+              "paid": "0x0c54d79fe128c85b0b45c6f2cb3f667aa19e90f4cbff00000000000000610000",
+              "remainingBudgetAfter": "0xb5cc5709f32de3a4d6c23790a7be21f6cfc4513cb5ff00000000000000610500",
+              "remainingProviderCapAfter": "0xdd998db4d578b9ed30ee0b703d7f021ab74b10965bff00000000000000610500"
+            },
+            "requestedUsd": 200,
+            "settledUsd": 0,
+            "paid": false,
+            "remainingBudgetUsd": 150,
+            "remainingProviderCapUsd": 70,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": true,
+              "remainingCap": true
+            }
+          },
+          "auditor": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x6e3f8bc189ba770b6cf90c663d464e5652c11ee09d0000000000000000610500",
+              "settledAmount": "0x783eefb4f6b82bbdf1ca13e4288163d0078d6a372bff00000000000000610500",
+              "paid": "0x0c54d79fe128c85b0b45c6f2cb3f667aa19e90f4cbff00000000000000610000",
+              "remainingBudgetAfter": "0xb5cc5709f32de3a4d6c23790a7be21f6cfc4513cb5ff00000000000000610500",
+              "remainingProviderCapAfter": "0xdd998db4d578b9ed30ee0b703d7f021ab74b10965bff00000000000000610500"
+            },
+            "requestedUsd": 200,
+            "settledUsd": 0,
+            "paid": false,
+            "remainingBudgetUsd": 150,
+            "remainingProviderCapUsd": 70,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": true,
+              "remainingCap": true
+            }
+          },
+          "agent": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x6e3f8bc189ba770b6cf90c663d464e5652c11ee09d0000000000000000610500",
+              "settledAmount": "0x783eefb4f6b82bbdf1ca13e4288163d0078d6a372bff00000000000000610500",
+              "paid": "0x0c54d79fe128c85b0b45c6f2cb3f667aa19e90f4cbff00000000000000610000",
+              "remainingBudgetAfter": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "remainingProviderCapAfter": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "requestedUsd": 200,
+            "settledUsd": 0,
+            "paid": false,
+            "remainingBudgetUsd": null,
+            "remainingProviderCapUsd": null,
+            "decrypt": {
+              "requested": true,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": false,
+              "remainingCap": false
+            }
+          },
+          "meridian": {
+            "getter": "reverted: error"
+          },
+          "clearsky": {
+            "getter": "allowed",
+            "handles": {
+              "requestedAmount": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "settledAmount": "0x783eefb4f6b82bbdf1ca13e4288163d0078d6a372bff00000000000000610500",
+              "paid": "0x0c54d79fe128c85b0b45c6f2cb3f667aa19e90f4cbff00000000000000610000",
+              "remainingBudgetAfter": "0x0000000000000000000000000000000000000000000000000000000000000000",
+              "remainingProviderCapAfter": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "requestedUsd": null,
+            "settledUsd": 0,
+            "paid": false,
+            "remainingBudgetUsd": null,
+            "remainingProviderCapUsd": null,
+            "decrypt": {
+              "requested": false,
+              "settled": true,
+              "paid": true,
+              "remainingBudget": false,
+              "remainingCap": false
+            }
+          },
+          "pulsegrid": {
+            "getter": "reverted: error"
+          }
+        }
+      }
+    ],
+    "balances": {
+      "meridian": {
+        "handle": "0x6d9d9e82a2faedc0def551d10c3d6543690ec41556ff00000000000000610500",
+        "balanceUsd": 260,
+        "decryptedBy": "meridian",
+        "ok": true
+      },
+      "clearsky": {
+        "handle": "0x4364da4cf3dbedb11bf333190aef2efa2a837a54c0ff00000000000000610500",
+        "balanceUsd": 480,
+        "decryptedBy": "clearsky",
+        "ok": true
+      },
+      "pulsegrid": {
+        "handle": "0xf76c682a364f6f8418264773ebbe99f3c0a34ea752ff00000000000000610500",
+        "balanceUsd": 310,
+        "decryptedBy": "pulsegrid",
+        "ok": true
+      },
+      "vault": {
+        "handle": "0x7d1be4218abdeda86dce05cb9435a86c1591ea566aff00000000000000610500",
+        "balanceUsd": null,
+        "decryptedBy": "owner",
+        "ok": false,
+        "note": "vault balance handle is only ACL-allowed to the vault contract itself"
+      }
+    },
+    "paymentCount": 5,
+    "auditor": {
+      "address": "0x848556BF2467724e2940c901197095D48Fca1Da5",
+      "expiresAt": "1799240546",
+      "expiresAtIso": "2027-01-06T13:02:26.000Z",
+      "active": true
+    },
+    "providers": [
+      {
+        "id": "meridian",
+        "name": "Meridian SEC Filings API",
+        "address": "0x00bC9a9BF4B30921CdAD78Ac30A0e159B1272bec",
+        "capHandle": "0x4afcedfddb35d0208fc0933b61d18268164a91a0a70000000000000000610500",
+        "spentHandle": "0x0b3999bd70d2dee108108870d19627567856931d42ff00000000000000610500",
+        "capUsd": 400,
+        "spentUsd": 260,
+        "providerCanDecryptOwnCap": false
+      },
+      {
+        "id": "clearsky",
+        "name": "ClearSky US Freight Telemetry",
+        "address": "0x8ab8Ea3631ACE61D93CA95d0C684DF1B9a4750aE",
+        "capHandle": "0x170c0fd151071600129a1520acaa524c6d7fea2a6b0000000000000000610500",
+        "spentHandle": "0x23228bc12c14556730f2beecd9bd910882eab87bdcff00000000000000610500",
+        "capUsd": 550,
+        "spentUsd": 480,
+        "providerCanDecryptOwnCap": false
+      },
+      {
+        "id": "pulsegrid",
+        "name": "PulseGrid US Retail Foot-Traffic",
+        "address": "0x5232710E61B88A10FfD4c4F39b19391d1bd549C3",
+        "capHandle": "0xa00d68592d49dc7f140ad73c2729ced3a7ef9bd33f0000000000000000610500",
+        "spentHandle": "0xaf18e40357c869c86f622828c9753cd1c68f984660ff00000000000000610500",
+        "capUsd": 450,
+        "spentUsd": 310,
+        "providerCanDecryptOwnCap": false
+      }
+    ]
+  },
+  "roles": {
+    "owner": "0xaeba65Adc3338B3F338c12Acb12b83edBB64663a",
+    "agent": "0xdbEFcBB4B50F3884267e5353be6a9F46d9265a64",
+    "meridian": "0x00bC9a9BF4B30921CdAD78Ac30A0e159B1272bec",
+    "clearsky": "0x8ab8Ea3631ACE61D93CA95d0C684DF1B9a4750aE",
+    "pulsegrid": "0x5232710E61B88A10FfD4c4F39b19391d1bd549C3",
+    "auditor": "0x848556BF2467724e2940c901197095D48Fca1Da5"
+  }
+}
